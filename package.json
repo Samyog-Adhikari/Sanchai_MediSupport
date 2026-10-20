@@ -1,0 +1,15 @@
+{
+  "name": "sanchai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sanchai / Rx Reader - Handwritten prescription reader & home medicine matcher",
+  "packageManager": "pnpm@12.11.2",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter web start",
+    "lint": "pnpm --filter web lint",
+    "clean": "pnpm -r exec rm -rf node_modules .next dist"
+  },
+  "devDependencies": {}
+}

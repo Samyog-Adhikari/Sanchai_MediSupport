@@ -1,0 +1,44 @@
+
+1. File Upload : bunx --bun shadcn add @beui/attachment-upload
+2, bunx --bun shadcn add @beui/swipeable-list 
+3. bunx --bun shadcn add @beui/morphing-tabs
+4. bunx --bun shadcn add @beui/expandable-tabs
+5. bunx --bun shadcn add @beui/availability-scheduler
+6. bunx --bun shadcn add @beui/notification-stack
+7. bunx --bun shadcn add @beui/loader
+8. bunx --bun shadcn add @beui/table    
+9. bunx --bun shadcn add @beui/wheel-picker
+10. bunx --bun shadcn add @beui/smooth-scroll 
+11. bunx --bun shadcn add @beui/bouncy-accordion (Use This Mainly In Dropdown Type And Where We Can Use) 
+12. bunx --bun shadcn add @beui/animated-toast-stack
+13. bunx --bun shadcn add @beui/action-swap-cascade
+14. bunx --bun shadcn add @beui/animated-badge 
+15. bunx --bun shadcn add @beui/text-scramble
+16. bunx --bun shadcn add @beui/center-morph-modal (Use This In The Calculator One)
+17. bunx --bun shadcn add @beui/dock ( While Making Mbl Responsivve) 
+18. bunx --bun shadcn add @beui/file-tree (While Making Admin Portal)
+19. bunx --bun shadcn add @beui/animated-sidebar 
+20. bunx --bun shadcn add @beui/shared-layout-bg 
+21. bunx --bun shadcn add @beui/pull-to-refresh 
+22. bunx --bun shadcn add @beui/radio
+23. bunx --bun shadcn add @beui/checkbox 
+24. bunx --bun shadcn add @beui/multi-select 
+25. bunx --bun shadcn add @beui/combobox 
+26. bunx --bun shadcn add @beui/select 
+27. bunx --bun shadcn add @beui/input
+28. bunx --bun shadcn add @beui/switch
+29. bunx --bun shadcn add @beui/tabs
+30. bunx --bun shadcn add @beui/marquee (Only If Needed )
+31. bunx --bun shadcn add @beui/adaptive-stepper
+32. bunx --bun shadcn add @beui/expandable-control (If Required ) 
+33. bunx --bun shadcn add @beui/expanding-arrow-button 
+34. bunx --bun shadcn add @beui/button-metallic (But In Our Theme )
+35. bunx --bun shadcn add @beui/breadcrumb 
+36. bunx --bun shadcn add @beui/chat-app 
+37. bunx --bun shadcn add @beui/ai-sidebar (For Suitable Work Only )
+38 bunx --bun shadcn add @beui/voice-orb
+39.bunx --bun shadcn add @beui/message-bubble
+40.bunx --bun shadcn add @beui/message-scroller
+41. bunx --bun shadcn add @beui/todo-list
+42. bunx --bun shadcn add @beui/streaming-response
+43. bunx --bun shadcn add @beui/citations

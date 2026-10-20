@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.uv/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Environment
+.env.local
+.env.*.local
+!.env.example
+
+# Supabase
+.supabase/
+
+# Cache and logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.turbo/
+.cache/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
